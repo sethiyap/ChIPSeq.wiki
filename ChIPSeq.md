@@ -12,4 +12,4 @@ Run the function as:
 ## Output
 1. outfile_GenesWithMotifs.txt
 2. Location of motif
-![](https://www.dropbox.com/s/flq8wg5llg35x19/motif_location_on_sequence.png?dl=0)
+![Location of motif](https://www.dropbox.com/s/flq8wg5llg35x19/motif_location_on_sequence.png?dl=0)
