@@ -10,5 +10,5 @@ Run the function as:
 ## motif_location_on_sequence(fastaSequence, mymotifs,"outfile",x = "start")
 ## Output
 1. outfile_GenesWithMotifs.txt
-2. Location of motif
+2. Motif location visualisation
 ![](https://github.com/sethiyap/ChIPSeq/blob/master/motif_location_on_sequence.png)
