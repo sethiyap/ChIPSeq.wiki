@@ -7,7 +7,6 @@ This function takes into account the reverse complement of the motif while findi
 
 Run the function as:
 
-
 ## motif_location_on_sequence(fastaSequence, mymotifs,"outfile",x = "start")
 ## Output
 1. outfile_GenesWithMotifs.txt
